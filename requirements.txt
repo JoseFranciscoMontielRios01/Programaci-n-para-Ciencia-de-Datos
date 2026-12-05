@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+pandas
+numpy
+matplotlib
+seaborn
+feedparser
+newspaper3k
+lxml_html_clean
+# Opcionales (importados dinámicamente dentro de las funciones)
+# selenium
+# google-api-python-client
