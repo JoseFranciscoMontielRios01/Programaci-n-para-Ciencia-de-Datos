@@ -1,6 +1,5 @@
-# Programacion-para-Ciencia-de-Datos
-
-# Portafolio de Web Scraping y Análisis de Datos
+# Programación-para-Ciencia-de-Datos
+Portafolio de Web Scraping y Análisis de Datos
 
 > Repositorio de práctica del curso **Ciencias de Datos con Python** (GeeksforGeeks).
 > Implementación híbrida: **intento estricto fiel al tutorial de GFG** + **fallback reproducible** para garantizar que el análisis siempre se ejecute.
